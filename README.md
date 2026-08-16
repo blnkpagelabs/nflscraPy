@@ -1,3 +1,5 @@
+
+
 # Welcome to `nflscraPy`
 
 This package was inspired by the creators of `nflscrapR` and `nflfastR` and 
@@ -20,7 +22,7 @@ Hopefully, this package builds upon the availabilty of open-source resources for
 
 To be respectful of Pro Football Reference's servers each function incorporates sleeps between 3.5 to 5.5 seconds after every request
 
-Remove or reduce these intervals at your own risk – Pro Football Reference & Cloudflare will temporarily/permanently suspend access if you throttle their servers
+Remove or reduce these intervals at your own risk – Pro Football Reference & Cloudflare will temporarily/permanently suspend access if you throttle their servers
 
 ![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cloudy.png)
 
@@ -219,11 +221,11 @@ nflSlowPy Alias
 
 **`tm_spread`**
 
-Consensus Closing Spread Per Pro Football Reference – a spread of `0` indicates the Game Was a Pk'em
+Consensus Closing Spread Per Pro Football Reference – a spread of `0` indicates the Game Was a Pk'em
 
 **`opp_spread`**
 
-Consensus Closing Spread Per Pro Football Reference – a spread of `0` indicates the Game Was a Pk'em
+Consensus Closing Spread Per Pro Football Reference – a spread of `0` indicates the Game Was a Pk'em
 
 **`total`**
 
@@ -391,7 +393,7 @@ Total Yards That a Quarterback(s) Was Sacked For
 
 **`fumbles`**
 
-Total Fumbles – Includes Those That Were Recovered and Lost
+Total Fumbles – Includes Those That Were Recovered and Lost
 
 **`fumbles_lost`**
 
@@ -576,7 +578,7 @@ The Gamelog's Primary Key
 ```python
 import nflscraPy
 
-gamelog_roster = nflscraPy._gamelog_roster(
+gamelog_scoring = nflscraPy._gamelog_scoring(
     'https://www.pro-football-reference.com/boxscores/202212180jax.htm'
 )
 ```
@@ -657,7 +659,7 @@ The Score of the Game's `opp` After the Scoring Event Occured
 
 **`description`**
 
-The Description of the Scoring Event – Including the Player's invovled, the play type, and associated yardage of the scoring event.
+The Description of the Scoring Event – Including the Player's invovled, the play type, and associated yardage of the scoring event.
 
 **`boxscore_stats_link`**
 
@@ -715,7 +717,7 @@ nflSlowPy Alias
 
 **`player_href`**
 
-The Player's Pro Football Reference HREF – Useful as a Unique Player ID and to Scrape Additional Player Statistics Not Yet Covered by nflSlowPy
+The Player's Pro Football Reference HREF – Useful as a Unique Player ID and to Scrape Additional Player Statistics Not Yet Covered by nflSlowPy
 
 **`player`**
 
@@ -781,7 +783,7 @@ nflSlowPy Alias
 
 **`player_href`**
 
-The Player's Pro Football Reference HREF – Useful as a Unique Player ID and to Scrape Additional Player Statistics Not Yet Covered by nflSlowPy
+The Player's Pro Football Reference HREF – Useful as a Unique Player ID and to Scrape Additional Player Statistics Not Yet Covered by nflSlowPy
 
 **`player`**
 
@@ -893,7 +895,7 @@ Individual Scenario of the Split
 
 **`splits_side`**
 
-Whether the Split Stats Reflect the Teams's Performance or Opponent's in any Given Scenario – `For` | `Against`
+Whether the Split Stats Reflect the Teams's Performance or Opponent's in any Given Scenario – `For` | `Against`
 
 **`total_plays`**
 
@@ -1130,11 +1132,11 @@ Opp's Pregame Win Probability w/ Quarterback Adjustment Incl.
 
 **`tm_qb_game_value`**
 
-Tm's QB Game Elo Value – Performance Based
+Tm's QB Game Elo Value – Performance Based
 
 **`opp_qb_game_value`**
 
-Opp's QB Game Elo Value – Performance Based
+Opp's QB Game Elo Value – Performance Based
 
 **`tm_qb_post_game_value`**
 
@@ -1264,7 +1266,7 @@ Player's Running Style – Default indicates Average Stride
 
 **`player_handedness`**
 
-Player Handedness – Right or Left
+Player Handedness – Right or Left
 
 **`player_height`**
 
